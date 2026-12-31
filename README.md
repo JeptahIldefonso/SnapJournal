@@ -1,0 +1,2 @@
+# SnapJournal
+Mobile app
